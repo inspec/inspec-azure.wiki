@@ -1,5 +1,7 @@
 ## New Azure Cloud Resources
-
-## Improvements
+- Migrate Project Machines
+- Migrate Assessment
+- Migrate Project Events
 
 ## Bug Fixes
+- Minumum Service principal role required
